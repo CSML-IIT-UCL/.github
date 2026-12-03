@@ -9,7 +9,7 @@
 - [NCP](https://github.com/CSML-IIT-UCL/NCP) - ⭐ 7 🍴 2 - [CSML](https://github.com/CSML-IIT-UCL)
 - [powr](https://github.com/CSML-IIT-UCL/powr) - ⭐ 7 🍴 4 - [CSML](https://github.com/CSML-IIT-UCL)
 - [Tasml](https://github.com/RuohanW/Tasml) - ⭐ 6 🍴 1 - [Ruohan Wang](https://github.com/RuohanW)
-- [encoderops](https://github.com/pietronvll/encoderops) - ⭐ 4 - [Pietro Novelli](https://github.com/Pietronvll)
+- [encoderops](https://github.com/pietronvll/encoderops) - ⭐ 5 - [Pietro Novelli](https://github.com/Pietronvll)
 - [RMOT](https://github.com/CSML-IIT-UCL/RMOT) - ⭐ 3 - [CSML](https://github.com/CSML-IIT-UCL)
 - [onlineLTL](https://github.com/prolearner/onlineLTL) - ⭐ 3 🍴 1 - [Riccardo Grazzi](https://github.com/prolearner)
 - [bioptexps](https://github.com/CSML-IIT-UCL/bioptexps) - ⭐ 2 - [CSML](https://github.com/CSML-IIT-UCL)
